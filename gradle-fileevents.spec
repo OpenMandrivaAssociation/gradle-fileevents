@@ -19,7 +19,6 @@ Source0:	%{url}/archive/refs/tags/%{version}.tar.gz#/%{name}-%{version}.tar.gz
 BuildRequires:	java-current-devel
 BuildRequires:	sysjar
 BuildRequires:	javapackages-filesystem
-BuildRequires:	clang
 BuildRequires:	libstdc++-devel
 BuildRequires:	binutils
 BuildRequires:	mvn(net.rubygrapefruit:native-platform)
